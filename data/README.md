@@ -52,7 +52,7 @@ rw{Family}{NN}n{N}f{F}.dat
 ```
 
 ### Parameter Breakdown:
-- **`{Family}`**: Instance family — `E`, `G`, or `H` in the original dataset
+- **`{Family}`**: Instance family — `A`, `B`, or `C`
 - **`{NN}`**: Two-digit progressive number within the family (`01`, `02`, `03`)
 - **`n{N}`**: Number of items in the instance
 - **`f{F}`**: Bin-setup cost of the frozen class
