@@ -32,10 +32,11 @@ This problem naturally arises in production planning and logistics applications 
 
 In the referenced paper, we:
 
-- Introduce a novel Integer Linear Programming formulation for this problem and analyze its LP relaxation properties;
-- Propose valid inequalities that strengthen the LP relaxation and improve the optimal worst-case performance;
-- Derive theoretical upper bounds on the number of bins required, enabling significant problem size reduction;
-- Establish a comprehensive benchmark of 480 instances and demonstrate substantial computational improvements through the integration of MCI and bin-number bounds.
+- introduce a natural Integer Linear Programming (ILP) formulation for the Bin Packing Problem with Setups (BPPS) and show that its LP relaxation can yield arbitrarily weak lower bounds in the worst case;
+- propose the Minimum Classes Inequalities (MCIs), which strengthen the LP relaxation and guarantee a worst-case performance ratio of 1/2 with respect to the optimal BPPS value;
+- derive the Minimum Bins Inequality (MBI) and an upper bound on the number of bins in any optimal solution, reducing the number of variables and constraints of the ILP formulation;
+- develop an arc-flow formulation for the BPPS, based on a tailored graph construction and compression procedure, and show that its LP relaxation dominates that of the natural formulation; the MCIs and MBI are extended to this formulation as well;
+- build a benchmark of 576 randomly generated instances and 36 real-world instances from a vehicle-routing application and demonstrate that the natural formulation is more effective on instances with small or medium item weights, while the arc-flow formulation dominates on instances with large item weights and on the real-world testbed.
 
 <br>
 
@@ -43,6 +44,7 @@ In the referenced paper, we:
 
 - **[`data/`](data/)**: Instance data and documentation
   - [`data/instances/`](data/instances/): Directory containing all BPPS instance files (576 randomly generated instances + 36 real-world instances)
+  - [`data/bestSol/`](data/bestSol/): Directory containing the best known solutions for all the instances of the testbed
   - [`data/computational_results.xlsx`](data/computational_results.xlsx): Extended computational results reported in the paper (detailed per-instance results)
   - Two small example instances, referring to Figure 1 of the paper.
   
