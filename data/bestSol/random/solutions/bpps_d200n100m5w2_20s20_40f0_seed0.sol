@@ -1,0 +1,8 @@
+7	7
+bin_1	200	item_62	item_80	item_77	item_75	item_74	item_67	item_68	item_69	item_95	item_81	item_86	item_88	item_93	item_89
+bin_2	197	item_72	item_78	item_64	item_66	item_70	item_71	item_61	item_79	item_63	item_65	item_73	item_76
+bin_3	177	item_51	item_50	item_52	item_58	item_59	item_60	item_48	item_55	item_45	item_46	item_54	item_56	item_49	item_53	item_57	item_47
+bin_4	189	item_29	item_32	item_38	item_40	item_30	item_31	item_36	item_39	item_33	item_43	item_90	item_92	item_94	item_99	item_82	item_85	item_83	item_84	item_98	item_96	item_87	item_97
+bin_5	199	item_24	item_37	item_26	item_27	item_44	item_34	item_35	item_42	item_28	item_25	item_41
+bin_6	200	item_6	item_21	item_5	item_4	item_3	item_8	item_1	item_20	item_10	item_12	item_13	item_16	item_100	item_91
+bin_7	190	item_9	item_11	item_18	item_19	item_17	item_22	item_14	item_15	item_7	item_23	item_2

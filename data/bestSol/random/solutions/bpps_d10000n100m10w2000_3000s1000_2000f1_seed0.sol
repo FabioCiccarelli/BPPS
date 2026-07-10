@@ -1,0 +1,34 @@
+458	33
+bin_1	8387	item_91	item_90	item_99
+bin_2	8668	item_98	item_92	item_94
+bin_3	9785	item_96	item_93	item_97
+bin_4	9986	item_89	item_88	item_95
+bin_5	8284	item_81	item_83	item_77
+bin_6	9552	item_76	item_84	item_87
+bin_7	8894	item_86	item_85	item_79
+bin_8	9895	item_82	item_80	item_78
+bin_9	8888	item_71	item_72	item_74
+bin_10	8870	item_64	item_70	item_65
+bin_11	9469	item_66	item_68	item_67
+bin_12	9792	item_55	item_54	item_69
+bin_13	9502	item_63	item_57	item_53
+bin_14	9772	item_62	item_59	item_61
+bin_15	8675	item_58	item_56	item_60
+bin_16	8009	item_50	item_51	item_52
+bin_17	9132	item_47	item_46	item_49
+bin_18	9977	item_45	item_48	item_100
+bin_19	7982	item_40	item_39	item_41
+bin_20	9840	item_37	item_36	item_35
+bin_21	9484	item_38	item_44	item_33
+bin_22	9901	item_34	item_43	item_42
+bin_23	9203	item_24	item_32	item_27
+bin_24	9647	item_31	item_26	item_23
+bin_25	9821	item_29	item_28	item_25
+bin_26	8949	item_18	item_75	item_73
+bin_27	9478	item_12	item_15	item_13	item_20
+bin_28	8846	item_19	item_9	item_21
+bin_29	8878	item_10	item_14	item_17
+bin_30	9767	item_11	item_16	item_22
+bin_31	9949	item_3	item_2	item_30
+bin_32	8748	item_4	item_8	item_6
+bin_33	9758	item_7	item_1	item_5

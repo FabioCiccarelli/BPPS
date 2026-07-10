@@ -17,7 +17,7 @@ This repository is associated with the research paper:
 >
 > 📄 [**Read the article**](https://arxiv.org/abs/2509.10075)
 
-It contains the entire set of 480 benchmark instances for the Bin Packing Problem with Setups (BPPS), the instance generator, and an extended version of the computational results reported in the paper.
+It contains the entire set of 576 randomly generated instances + 36 real-world instances for the Bin Packing Problem with Setups (BPPS), the random instance generator, and an extended version of the computational results reported in the paper.
 
 <br>
 
@@ -42,12 +42,12 @@ In the referenced paper, we:
 ## 📁 Repository Structure
 
 - **[`data/`](data/)**: Instance data and documentation
-  - [`data/instances/`](data/instances/): Directory containing all BPPS instance files (480 benchmark instances)
+  - [`data/instances/`](data/instances/): Directory containing all BPPS instance files (576 randomly generated instances + 36 real-world instances)
   - [`data/computational_results.xlsx`](data/computational_results.xlsx): Extended computational results reported in the paper (detailed per-instance results)
   - Two small example instances, referring to Figure 1 of the paper.
   
-- **[`generator/`](generator/)**: Instance generation toolkit
-  - [`generator/bpps_instance_generator.py`](generator/bpps_instance_generator.py): Python script for generating new BPPS instances
+- **[`generator/`](generator/)**: Random instance generation toolkit
+  - [`generator/bpps_instance_generator.py`](generator/bpps_instance_generator.py): Python script for generating new BPPS random instances
   - [`generator/example_usage.py`](generator/example_usage.py): Examples demonstrating different ways to use the generator
   - [`generator/configs/`](generator/configs/): Example configuration files for instance generation
     

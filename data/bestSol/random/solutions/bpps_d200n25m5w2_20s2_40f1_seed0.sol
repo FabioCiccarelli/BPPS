@@ -1,0 +1,4 @@
+47	3
+bin_1	162	item_18	item_20	item_17	item_19	item_24	item_21	item_23	item_22	item_25
+bin_2	65	item_12	item_11	item_15	item_13	item_16	item_14
+bin_3	175	item_4	item_3	item_2	item_1	item_8	item_10	item_5	item_6	item_9	item_7

@@ -1,6 +1,6 @@
 # BPPS Instance Generator
 
-Python script for generating Bin Packing Problem with Setups (BPPS) benchmark instances.
+Python script for generating random Bin Packing Problem with Setups (BPPS) benchmark instances.
 
 ## 🚀 Features
 

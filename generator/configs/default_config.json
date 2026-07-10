@@ -7,7 +7,6 @@
   "num_items": [
     25,
     50,
-    75,
     100,
     200
   ],
@@ -17,12 +16,20 @@
   ],
   "item_weight_ranges": [
     [
-      0.05,
-      0.15
+      0.01,
+      0.10
     ],
     [
-      0.15,
-      0.3
+      0.10,
+      0.20
+    ],
+    [
+      0.20,
+      0.30
+    ],
+    [
+      0.01,
+      0.30
     ]
   ],
   "setup_weight_ranges": [
@@ -33,6 +40,10 @@
     [
       0.1,
       0.2
+    ],
+    [
+      0.01,
+      0.20
     ]
   ],
   "setup_cost_flags": [
@@ -40,8 +51,7 @@
     1
   ],
   "seeds": [
-    0,
-    1
+    0
   ],
   "min_items_per_class": 2,
   "output_directory": "./generated_instances"

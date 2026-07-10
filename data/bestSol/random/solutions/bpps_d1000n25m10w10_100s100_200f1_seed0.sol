@@ -1,0 +1,4 @@
+59	3
+bin_1	998	item_7	item_6	item_10	item_11	item_22	item_23
+bin_2	979	item_4	item_3	item_5	item_17	item_18	item_16	item_14	item_15	item_19	item_25	item_24
+bin_3	998	item_2	item_1	item_8	item_9	item_12	item_13	item_21	item_20
