@@ -17,7 +17,7 @@ This repository is associated with the research paper:
 >
 > 📄 [**Read the article**](https://arxiv.org/abs/2509.10075)
 
-It contains the entire set of 576 randomly generated instances + 36 real-world instances for the Bin Packing Problem with Setups (BPPS), the random instance generator, exact solver implementations of the formulations discussed in the paper, and an extended version of the computational results reported in the paper.
+It contains the entire set of 576 randomly generated instances + 36 real-world instances for the Bin Packing Problem with Setups (BPPS), the random instance generator, implementations of the formulations discussed in the paper, and an extended version of the computational results reported in the paper.
 
 <br>
 
