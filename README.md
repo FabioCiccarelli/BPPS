@@ -17,7 +17,7 @@ This repository is associated with the research paper:
 >
 > 📄 [**Read the article**](https://arxiv.org/abs/2509.10075)
 
-It contains the entire set of 576 randomly generated instances + 36 real-world instances for the Bin Packing Problem with Setups (BPPS), the random instance generator, and an extended version of the computational results reported in the paper.
+It contains the entire set of 576 randomly generated instances + 36 real-world instances for the Bin Packing Problem with Setups (BPPS), the random instance generator, exact solver implementations of the formulations discussed in the paper, and an extended version of the computational results reported in the paper.
 
 <br>
 
@@ -52,6 +52,8 @@ In the referenced paper, we:
   - [`generator/bpps_instance_generator.py`](generator/bpps_instance_generator.py): Python script for generating new BPPS random instances
   - [`generator/example_usage.py`](generator/example_usage.py): Examples demonstrating different ways to use the generator
   - [`generator/configs/`](generator/configs/): Example configuration files for instance generation
+
+- **[`solver/`](solver/)**: Exact C++ solver implementations of the natural and arc-flow formulations (see the [solver documentation](solver/README.md) for build and usage instructions)
     
 
 <br>
