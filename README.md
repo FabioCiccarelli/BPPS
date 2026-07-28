@@ -53,7 +53,7 @@ In the referenced paper, we:
   - [`generator/example_usage.py`](generator/example_usage.py): Examples demonstrating different ways to use the generator
   - [`generator/configs/`](generator/configs/): Example configuration files for instance generation
 
-- **[`solver/`](solver/)**: Exact C++ solver implementations of the natural and arc-flow formulations (see the [solver documentation](solver/README.md) for build and usage instructions)
+- **[`solver/`](solver/)**: Implementations of the natural and arc-flow formulations (see the [solver documentation](solver/README.md) for build and usage instructions)
     
 
 <br>
