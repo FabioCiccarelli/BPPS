@@ -12,10 +12,10 @@
 
 This repository is associated with the research paper:
 
-> **"The Bin Packing Problem with Setups: Formulation, Structural Properties and Computational Insights"**  
+> **"The Bin Packing Problem with Setups: Formulations, Structural Properties and Computational Insights"**  
 > by R. Baldacci, F. Ciccarelli, S. Coniglio, V. Dose and F. Furini.  
 >
-> 📄 [**Read the article**](https://arxiv.org/abs/2509.10075)
+> 📄 [**Read the article**](https://doi.org/10.1016/j.ejor.2026.11.005)
 
 It contains the entire set of 576 randomly generated instances + 36 real-world instances for the Bin Packing Problem with Setups (BPPS), the random instance generator, implementations of the formulations discussed in the paper, and an extended version of the computational results reported in the paper.
 
@@ -64,13 +64,14 @@ In the referenced paper, we:
 If you use this dataset or the instance generator in academic work, please cite:
 
 ```bibtex
-@misc{baldacci2025binpackingproblemsetups,
-      title={The Bin Packing Problem with Setups: Formulation, Structural Properties and Computational Insights}, 
-      author={Roberto Baldacci and Fabio Ciccarelli and Stefano Conglio and Valerio Dose and Fabio Furini},
-      year={2025},
-      eprint={2509.10075},
-      archivePrefix={arXiv},
-}
+@article{BALDACCI2026,
+        title = {The Bin Packing Problem with Setups: Formulations, structural properties and computational insights},
+        journal = {European Journal of Operational Research},
+        year = {2026},
+        issn = {0377-2217},
+        doi = {https://doi.org/10.1016/j.ejor.2026.11.005},
+        author = {Roberto Baldacci and Fabio Ciccarelli and Valerio Dose and Stefano Coniglio and Fabio Furini}
+        }
 ```
 ---
 
